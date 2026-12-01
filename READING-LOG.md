@@ -1,6 +1,6 @@
 # Reading Log
 
-Auto-generated from my paper queue. Last updated 2026-11-26.
+Auto-generated from my paper queue. Last updated 2026-11-30.
 **30** papers read · **13** notes · **11** active days
 
 ![reading heatmap](reading-heatmap.svg)
